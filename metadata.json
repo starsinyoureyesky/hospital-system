@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Hospital Intelligent Dispatcher",
+  "description": "An AI-powered hospital system that routes user intents to specialized sub-agents (Patient Mgmt, Scheduler, Medical Records, Billing) using Google Gemini.",
+  "requestFramePermissions": []
+}
